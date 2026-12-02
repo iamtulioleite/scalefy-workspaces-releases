@@ -1,0 +1,37 @@
+name: Roadmap
+
+# Rebuilds roadmap/README.md from the Ideas discussions (votes = upvotes).
+on:
+  discussion:
+    types: [created, edited, deleted, labeled, unlabeled, closed, reopened, category_changed]
+  discussion_comment:
+    types: [created, deleted]
+  schedule:
+    - cron: "17 * * * *" # hourly: upvotes don't trigger events
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  discussions: read
+
+concurrency:
+  group: roadmap
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate roadmap
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 roadmap/generate.py
+      - name: Commit
+        run: |
+          git diff --quiet roadmap/README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add roadmap/README.md
+          git commit -m "docs(roadmap): update from discussions"
+          git push
