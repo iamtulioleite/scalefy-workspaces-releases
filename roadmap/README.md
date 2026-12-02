@@ -14,9 +14,11 @@ _Nothing here yet._
 _Nothing here yet._
 
 ## 💡 Most voted suggestions
-_Nothing here yet._
+| Votes | Suggestion | Comments |
+|---:|---|---:|
+| **1** | [Expand Multi-Account Support to Other AI Platforms](https://github.com/iamtulioleite/scalefy-workspaces-releases/discussions/1) | 0 |
 
 ## ✅ Done
 _Nothing here yet._
 
-<sub>Updated automatically from the discussions, sorted by votes. Last update: 2026-12-02 14:17 UTC.</sub>
+<sub>Updated automatically from the discussions, sorted by votes. Last update: 2026-12-02 15:24 UTC.</sub>
