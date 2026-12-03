@@ -26,7 +26,9 @@ jobs:
       - name: Generate roadmap
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 roadmap/generate.py
+        run: |
+          swift --version
+          swift roadmap/generate.swift
       - name: Commit
         run: |
           [ -z "$(git status --porcelain roadmap/README.md)" ] && exit 0
