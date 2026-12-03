@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="48" viewBox="0 0 214 48" role="img" aria-label="Vote on the roadmap">
+  <rect x=".75" y=".75" width="212.5" height="46.5" rx="11.5" fill="#15152b" stroke="#5b5ef0" stroke-width="1.5"/>
+  <path transform="translate(20 13)" fill="none" stroke="#a5a7ff" stroke-width="2" stroke-linejoin="round" d="M11 3 L19 17 H3 Z"/>
+  <text x="50" y="20" fill="#a5a7ff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="500">Ideas &amp; votes</text>
+  <text x="50" y="37" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700">Public roadmap</text>
+</svg>
