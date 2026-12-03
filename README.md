@@ -11,7 +11,7 @@
 <a href="https://github.com/iamtulioleite/scalefy-workspaces-releases/releases/latest"><img src="https://img.shields.io/github/v/release/iamtulioleite/scalefy-workspaces-releases?label=release&style=flat-square&labelColor=15152b&color=5b5ef0" alt="Latest release"></a>
 <a href="https://github.com/iamtulioleite/scalefy-workspaces-releases/releases"><img src="https://img.shields.io/github/downloads/iamtulioleite/scalefy-workspaces-releases/total?label=downloads&style=flat-square&labelColor=15152b&color=5b5ef0" alt="Downloads"></a>
 <img src="https://img.shields.io/badge/macOS-14%2B-5b5ef0?style=flat-square&labelColor=15152b&logo=apple&logoColor=white" alt="macOS 14 or later">
-<img src="https://img.shields.io/badge/Apple%20silicon-native-5b5ef0?style=flat-square&labelColor=15152b" alt="Native on Apple silicon">
+<img src="https://img.shields.io/badge/Apple%20silicon%20%2B%20Intel-universal-5b5ef0?style=flat-square&labelColor=15152b" alt="Universal: Apple silicon and Intel">
 <a href="https://github.com/iamtulioleite/scalefy-workspaces-releases/discussions/categories/ideas"><img src="https://img.shields.io/github/discussions/iamtulioleite/scalefy-workspaces-releases?label=ideas&style=flat-square&labelColor=15152b&color=5b5ef0" alt="Ideas"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-5b5ef0?style=flat-square&labelColor=15152b" alt="MIT License"></a>
 
@@ -95,7 +95,7 @@ It's a small native Mac app that lives in the menu bar. No account, no server, n
 3. Open it from Applications. A short welcome sets up your first workspaces; if you already use
    Claude, your current account becomes the first workspace and nothing is moved.
 
-You need a Mac with Apple silicon, macOS 14 Sonoma or later, and the [Claude desktop app](https://claude.ai/download) in
+You need macOS 14 Sonoma or later (Apple silicon or Intel) and the [Claude desktop app](https://claude.ai/download) in
 `/Applications`.
 
 > [!NOTE]
